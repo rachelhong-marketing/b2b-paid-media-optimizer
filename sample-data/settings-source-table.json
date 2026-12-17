@@ -1,0 +1,5 @@
+{
+  "target_cost_per_mql": 500,
+  "objective_by_channel": {"Display": "awareness"},
+  "target_cpm": {"Display": 12}
+}

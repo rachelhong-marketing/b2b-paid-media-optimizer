@@ -1,0 +1,12 @@
+objective,channel,campaign,ad,spend,mqls,cost_per_mql,status,why,confidence
+lead_gen,Email,Bank Webinar,Bank Webinar,0.0,15.0,,NO SPEND,"No spend in this period, nothing to judge",
+lead_gen,Email,Demo Request,Demo Request,0.0,9.0,,NO SPEND,"No spend in this period, nothing to judge",
+lead_gen,LinkedIn,Customer Data Cleanup Playbook,Customer Data Cleanup Playbook,25731.77,60.0,428.86,STRONG,"$429 per MQL, under your $500 target",High
+lead_gen,LinkedIn,One Customer Video,One Customer Video,19709.16,41.0,480.71,STRONG,"$481 per MQL, under your $500 target",High
+lead_gen,LinkedIn,[UNMAPPED] 2026-Q3-CCD-LinkedIn-Carousel-Test,[UNMAPPED] 2026-Q3-CCD-LinkedIn-Carousel-Test,5083.61,0.0,,HOLD,Fix the data first. Unmapped in the source table.,
+lead_gen,LinkedIn,[UNMAPPED] records-video-cta-v2,[UNMAPPED] records-video-cta-v2,0.0,1.0,,NO SPEND,"No spend in this period, nothing to judge",
+lead_gen,Meta,Customer Data Cleanup Playbook,Customer Data Cleanup Playbook,8584.99,31.0,276.94,STRONG,"$277 per MQL, under your $500 target",High
+lead_gen,Paid Search,Customer Data Cleanup Playbook,Customer Data Cleanup Playbook,28701.87,90.0,318.91,STRONG,"$319 per MQL, under your $500 target",High
+lead_gen,Unattributed (no UTM),Customer Data Cleanup Playbook,Customer Data Cleanup Playbook,0.0,2.0,,NO SPEND,"No spend in this period, nothing to judge",
+lead_gen,Unattributed (no UTM),Demo Request,Demo Request,0.0,3.0,,NO SPEND,"No spend in this period, nothing to judge",
+awareness,Display,One Customer Video,One Customer Video,21092.39,,8.98,FIX,click rate 0.12% is under the 0.3% floor,

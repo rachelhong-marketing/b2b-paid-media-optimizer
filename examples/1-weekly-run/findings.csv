@@ -1,0 +1,12 @@
+objective,channel,campaign,ad,spend,mqls,cost_per_mql,status,why,confidence
+lead_gen,linkedin,Lead Gen: Benchmark Report,Benchmark report carousel,7200.0,17.0,423.53,WATCH,"$424 per MQL, above your $400 target but within 1.5x",High
+lead_gen,linkedin,Lead Gen: Benchmark Report,Checklist single image,4800.0,14.0,342.86,STRONG,"$343 per MQL, under your $400 target",High
+lead_gen,linkedin,Lead Gen: Webinar,Webinar invite,3200.0,0.0,,CUT,"$3,200 spent, 1 lead, 0 MQLs",High
+lead_gen,google,Search: Brand,Brand terms,2400.0,27.0,88.89,STRONG,"$89 per MQL, under your $400 target",High
+lead_gen,google,Search: Category,Category terms,6000.0,21.0,285.71,STRONG,"$286 per MQL, under your $400 target",High
+lead_gen,google,Search: Competitor,Competitor terms,5600.0,7.0,800.0,REDUCE,$800 per MQL is 2.0x your $400 target,High
+lead_gen,meta,Retargeting,Retargeting demo CTA,2000.0,14.0,142.86,STRONG,"$143 per MQL, under your $400 target",High
+lead_gen,meta,Lookalike,Lookalike ebook,3600.0,1.0,3600.0,REDUCE,"$3,600 per MQL is 9.0x your $400 target",Low
+awareness,linkedin,Awareness: Brand Video,Brand video 30s,8000.0,,47.62,FIX,CPM $48 is 1.4x the $35 target; frequency 5.2 is over 4,
+awareness,meta,Awareness: Brand Reach,Brand reach short video,4000.0,,8.97,STRONG,"CPM $9 vs $12 target, click rate 0.90%",
+awareness,display,Awareness: Display,Display banners,6000.0,,2.47,FIX,click rate 0.12% is under the 0.3% floor,

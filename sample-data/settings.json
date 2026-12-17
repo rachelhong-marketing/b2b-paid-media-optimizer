@@ -1,0 +1,12 @@
+{
+  "target_cost_per_mql": 400,
+  "flag_above_multiple": 1.5,
+  "min_spend_multiple": 2,
+  "min_mqls_to_pick_winner": 5,
+  "max_budget_shift_pct": 20,
+  "target_cpm": {"linkedin": 35, "meta": 12, "display": 4},
+  "min_ctr_pct": 0.3,
+  "max_weekly_frequency": 4,
+  "fatigue_drop_pct": 40,
+  "fatigue_ctr_drop_pct": 20
+}
